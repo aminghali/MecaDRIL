@@ -17,7 +17,7 @@ Jinja2==2.10.1
 jsonschema==3.0.2
 jupyter-client==5.3.1
 jupyter-contrib-core==0.3.3
-jupyter-core==4.5.0
+jupyter-core==4.11.2
 jupyter-latex-envs==1.4.4
 kiwisolver==1.1.0
 MarkupSafe==1.1.1
